@@ -22,7 +22,7 @@ Before you do a FRESH INSTALL, please make sure you have those in a USB flash:
 
 
 
-ISO has a username "Admin" you can change it to your liking via the text editor or in Ntlite
+ISO has a username "Sam" you can change it to your liking via the text editor or in Ntlite
 
 I would advice you to try it in a virtual machine before doing a fresh install to check it out.
 
